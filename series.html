@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse KingFlix series, including trending shows and top rated seasons.">
+    <title>Series | KingFlix</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="series">
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="KingFlix home">
+            <span>KingFlix</span>
+        </a>
+        <nav class="nav" aria-label="Primary navigation">
+            <a href="index.html" class="nav-link" data-nav="home">Home</a>
+            <a href="movies.html" class="nav-link" data-nav="movies">Movies</a>
+            <a href="series.html" class="nav-link" data-nav="series">Series</a>
+            <a href="mylist.html" class="nav-link" data-nav="mylist">My List</a>
+            <a href="contact.html" class="nav-link" data-nav="contact">Contact</a>
+        </nav>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme">
+            <span class="theme-glyph" aria-hidden="true"></span>
+        </button>
+    </header>
+
+    <main>
+        <section class="hero hero-compact" style="--hero-image: url('img/series-hero.jpg');">
+            <div class="hero-inner">
+                <div class="hero-copy">
+                    <h1>Series</h1>
+                    <p>Character-led seasons, bingeable mysteries, and returning worlds ready for the next episode.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#trending-series" data-icon="play">Browse series</a>
+                        <a class="btn btn-secondary" href="mylist.html" data-icon="bookmark">View saved</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-header">
+                <div>
+                    <p class="section-kicker">Conversation starters</p>
+                    <h2>Trending series</h2>
+                </div>
+            </div>
+            <div class="rail" id="trending-series" aria-label="Trending series"></div>
+        </section>
+
+        <section class="section">
+            <div class="section-header">
+                <div>
+                    <p class="section-kicker">Fresh episodes</p>
+                    <h2>New series</h2>
+                </div>
+            </div>
+            <div class="rail" id="new-series" aria-label="New series"></div>
+        </section>
+
+        <section class="section">
+            <div class="section-header">
+                <div>
+                    <p class="section-kicker">Critic-friendly</p>
+                    <h2>Top rated</h2>
+                </div>
+            </div>
+            <div class="rail" id="top-rated" aria-label="Top rated series"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 KingFlix. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

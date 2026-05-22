@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact KingFlix support with feedback, account questions, or title requests.">
+    <title>Contact | KingFlix</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="KingFlix home">
+            <span>KingFlix</span>
+        </a>
+        <nav class="nav" aria-label="Primary navigation">
+            <a href="index.html" class="nav-link" data-nav="home">Home</a>
+            <a href="movies.html" class="nav-link" data-nav="movies">Movies</a>
+            <a href="series.html" class="nav-link" data-nav="series">Series</a>
+            <a href="mylist.html" class="nav-link" data-nav="mylist">My List</a>
+            <a href="contact.html" class="nav-link" data-nav="contact">Contact</a>
+        </nav>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme">
+            <span class="theme-glyph" aria-hidden="true"></span>
+        </button>
+    </header>
+
+    <main>
+        <section class="hero hero-compact" style="--hero-image: url('img/series-hero.jpg');">
+            <div class="hero-inner">
+                <div class="hero-copy">
+                    <h1>Contact</h1>
+                    <p>Tell us what should improve, what you want to watch next, or where support can help.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="page-panel">
+            <div class="contact-layout">
+                <div class="contact-note">
+                    <h2>Support that gets to the point.</h2>
+                    <p>Send one focused message and the KingFlix team will route it to the right desk.</p>
+                    <div class="contact-points">
+                        <div class="contact-point">
+                            <strong>Title requests</strong>
+                            <span>Suggest films, series, and collections for future programming.</span>
+                        </div>
+                        <div class="contact-point">
+                            <strong>Account help</strong>
+                            <span>Share the account email and the issue you are seeing.</span>
+                        </div>
+                        <div class="contact-point">
+                            <strong>Product feedback</strong>
+                            <span>Report confusing flows, missing details, or quality issues.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+                    <button class="btn btn-primary" type="submit" data-icon="send">Send message</button>
+                    <p class="form-status" id="formStatus" hidden>Message received. We will review it shortly.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 KingFlix. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

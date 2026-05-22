@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KingFlix is a curated streaming destination for movies, series, and watchlists.">
+    <title>KingFlix | Curated Streaming</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="KingFlix home">
+            <span>KingFlix</span>
+        </a>
+        <nav class="nav" aria-label="Primary navigation">
+            <a href="index.html" class="nav-link" data-nav="home">Home</a>
+            <a href="movies.html" class="nav-link" data-nav="movies">Movies</a>
+            <a href="series.html" class="nav-link" data-nav="series">Series</a>
+            <a href="mylist.html" class="nav-link" data-nav="mylist">My List</a>
+            <a href="contact.html" class="nav-link" data-nav="contact">Contact</a>
+        </nav>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme">
+            <span class="theme-glyph" aria-hidden="true"></span>
+        </button>
+    </header>
+
+    <main>
+        <section class="hero" style="--hero-image: url('img/movie-hero.jpg');">
+            <div class="hero-inner">
+                <div class="hero-copy">
+                    <h1>KingFlix</h1>
+                    <p>Curated movies, standout series, and a sharper way to choose what plays tonight.</p>
+                    <div class="hero-meta" aria-label="Featured titles">
+                        <span>Project Hail Mary</span>
+                        <span>Mandalorian &amp; Grogu</span>
+                        <span>Legends</span>
+                    </div>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#tonight" data-icon="play">Start watching</a>
+                        <a class="btn btn-secondary" href="mylist.html" data-icon="bookmark">Open my list</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="tonight">
+            <div class="section-header">
+                <div>
+                    <p class="section-kicker">Now streaming</p>
+                    <h2>Tonight's lineup</h2>
+                    <p class="section-lede">A tight mix of premieres, crowd picks, and critic-friendly titles from the KingFlix slate.</p>
+                </div>
+            </div>
+            <div class="rail" id="trending" aria-label="Tonight's lineup"></div>
+        </section>
+
+        <section class="feature-band" aria-labelledby="mood-heading">
+            <div class="feature-copy">
+                <h2 id="mood-heading">Pick by mood, not by scrolling forever.</h2>
+                <p>Jump into a polished shortlist when you know the feeling but not the title.</p>
+            </div>
+            <div class="mood-grid" aria-label="Viewing moods">
+                <div class="mood-tile">
+                    <strong>Big spectacle</strong>
+                    <span>Space, action, and franchise-scale nights.</span>
+                </div>
+                <div class="mood-tile">
+                    <strong>Smart thrillers</strong>
+                    <span>Lean, tense stories with a strong hook.</span>
+                </div>
+                <div class="mood-tile">
+                    <strong>Warm crowd picks</strong>
+                    <span>Easy recommendations for group watching.</span>
+                </div>
+                <div class="mood-tile">
+                    <strong>Series momentum</strong>
+                    <span>Shows built for one-more-episode viewing.</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-header">
+                <div>
+                    <p class="section-kicker">Fresh arrivals</p>
+                    <h2>New releases</h2>
+                </div>
+            </div>
+            <div class="rail" id="new-releases" aria-label="New releases"></div>
+        </section>
+
+        <section class="section">
+            <div class="section-header">
+                <div>
+                    <p class="section-kicker">Editorial picks</p>
+                    <h2>Top picks</h2>
+                </div>
+            </div>
+            <div class="rail" id="top-picks" aria-label="Top picks"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 KingFlix. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Review the movies and series saved to your KingFlix watchlist.">
+    <title>My List | KingFlix</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="mylist">
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="KingFlix home">
+            <span>KingFlix</span>
+        </a>
+        <nav class="nav" aria-label="Primary navigation">
+            <a href="index.html" class="nav-link" data-nav="home">Home</a>
+            <a href="movies.html" class="nav-link" data-nav="movies">Movies</a>
+            <a href="series.html" class="nav-link" data-nav="series">Series</a>
+            <a href="mylist.html" class="nav-link" data-nav="mylist">My List</a>
+            <a href="contact.html" class="nav-link" data-nav="contact">Contact</a>
+        </nav>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme">
+            <span class="theme-glyph" aria-hidden="true"></span>
+        </button>
+    </header>
+
+    <main>
+        <section class="hero hero-compact" style="--hero-image: url('img/movie-hero.jpg');">
+            <div class="hero-inner">
+                <div class="hero-copy">
+                    <h1>My List</h1>
+                    <p>Your saved movies and shows stay here, ready whenever the next watch window opens.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="movies.html" data-icon="play">Find movies</a>
+                        <a class="btn btn-secondary" href="series.html" data-icon="bookmark">Find series</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="page-panel" aria-labelledby="saved-heading">
+            <div class="list-header">
+                <div>
+                    <p class="section-kicker">Saved queue</p>
+                    <h2 id="saved-heading">Ready to watch</h2>
+                    <p class="section-lede">Use the bookmark button on any title to build this list.</p>
+                </div>
+            </div>
+            <div class="empty-state" id="empty-list">
+                <h2>No saved titles yet.</h2>
+                <p>Browse movies or series and save anything you want to revisit.</p>
+                <a class="btn btn-primary" href="movies.html" data-icon="play">Browse titles</a>
+            </div>
+            <div class="title-grid" id="saved-grid" aria-label="Saved titles"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 KingFlix. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
